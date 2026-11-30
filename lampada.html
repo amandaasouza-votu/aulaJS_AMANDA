@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lâmpada</title>
 </head>
+
 <body>
     <script>
-        function trocaImagem(){
+        function trocaImagem() {
             var elemento = document.getElementById("lamp");
-            if(elemento.src.match("bulbon")){
+            if (elemento.src.match("bulbon")) {
                 elemento.src = "https://www.w3schools.com/js/pic_bulboff.gif";
             } else {
                 elemento.src = "https://www.w3schools.com/js/pic_bulbon.gif";
@@ -17,6 +19,7 @@
         }
     </script>
     <h2>Clique na lâmpada para acender e apagar</h2>
-    <img id="lamp" onclick="trocaImagem()" src="https://www.w3schools.com/js/pic_bulboff.gif"/>
+    <img id="lamp" onclick="trocaImagem()" src="https://www.w3schools.com/js/pic_bulboff.gif" />
 </body>
+
 </html>
